@@ -9,7 +9,7 @@ The tables capture different intersections of data. For example:
 * Dataset A might contain population counts by gender and age.
 * Dataset B might detail gender and occupation.
 
-The package relies on linking these datasets together through their shared attributes. If Dataset A connects to Dataset B via "Gender," and Dataset B connects to Dataset C via "Occupation," then Datasets A and C become indirectly connected through a chain of dependencies. This interconnected data structure is essential for generating an accurate synthetic population.
+The package relies on linking these datasets together through their shared attributes. If Dataset A connects to Dataset B via "Gender," and Dataset B connects to Dataset C via "Occupation," then Datasets A and C become indirectly connected through a chain of dependencies. This interconnected data structure is essential for generating a synthetic population using this package.
 
 **2. Sequential Modeling (Chaining)**
 
